@@ -537,4 +537,4 @@ Pour toute question :
 3. Vérifier console navigateur (F12)
 4. Vérifier fichier `.env`
 
-**Bon développement ! 🚀**
+**Bon développement ou exploration ! 🚀**

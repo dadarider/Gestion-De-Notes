@@ -174,15 +174,15 @@ const Login = () => {
           {import.meta.env.DEV && (
             <div className="mt-6 pt-6 border-t border-gray-200">
               <p className="text-xs text-gray-500 mb-3 text-center">Connexion rapide (dev uniquement)</p>
-              <div className="grid grid-cols-3 gap-2">
+              <div className="flex justify-center">
                 <button
                   type="button"
                   onClick={() => remplirIdentifiants('admin')}
-                  className="px-3 py-2 text-xs bg-purple-100 text-purple-700 rounded hover:bg-purple-200 transition-colors"
+                  className="px-4 py-2 text-sm bg-purple-100 text-purple-700 rounded hover:bg-purple-200 transition-colors"
                 >
                   Admin
                 </button>
-                <button
+                {/* <button
                   type="button"
                   onClick={() => remplirIdentifiants('teacher')}
                   className="px-3 py-2 text-xs bg-blue-100 text-blue-700 rounded hover:bg-blue-200 transition-colors"
@@ -195,7 +195,7 @@ const Login = () => {
                   className="px-3 py-2 text-xs bg-green-100 text-green-700 rounded hover:bg-green-200 transition-colors"
                 >
                   Étudiant
-                </button>
+                </button> */}
               </div>
             </div>
           )}
